@@ -1,35 +1,44 @@
+/* ============================================================================
+   BOTÓN VOLVER ARRIBA
+   ============================================================================ */
 
-<<<<<<< HEAD
-header nav ul li a::before {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 0;
-    height: 2px;
-    background-color: var(--color-white);
-    transition: width var(--transition-base);
+#back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    color: var(--color-white);
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: var(--shadow-lg);
+    transition: all var(--transition-base);
+    z-index: 999;
+    display: none;
+    opacity: 0;
+    align-items: center;
+    justify-content: center;
 }
 
-header nav ul li a:hover {
-    background-color: rgba(255, 255, 255, 0.1);
+#back-to-top:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-xl);
+}
+
+#back-to-top:active {
     transform: translateY(-2px);
 }
 
-header nav ul li a:hover::before {
-    width: 80%;
+/* Responsive para el botón */
+@media (max-width: 768px) {
+    #back-to-top {
+        width: 45px;
+        height: 45px;
+        font-size: 1.3rem;
+        bottom: 15px;
+        right: 15px;
+    }
 }
-
-header nav ul li a:active {
-    transform: translateY(0);
-}
-
-
-/* ============================================================================
-   MAIN - CONTENIDO PRINCIPAL (TU SECCIÓN)
-   ============================================================================ */
-=======
-/* ======= SECCIÓN: CONTENIDO ======= */
->>>>>>> f5b7c62b4008b4f2632d5f2f4d47cc6313898d14
-
