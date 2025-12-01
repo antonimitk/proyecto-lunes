@@ -7,20 +7,34 @@
     <link rel="stylesheet" href="./style.css>
 </head>
 <body>
+<header>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Colaborativo</title>
 
-    <!-- ========== HEADER (otro integrante) ========== -->
-    <header>
-        <h1>Nombre del Proyecto</h1>
-        <nav>
-            <ul>
-                <li><a href="#">Inicio</a></li>
-                <li><a href="#">Información</a></li>
-                <li><a href="#">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
+    <link rel="stylesheet" href="./style.css">
 
+    <!-- Interacción simple: cambiar el título cuando la página carga -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            document.title = "Proyecto Colaborativo - Header Actualizado";
+        });
+    </script>
+</head>
+    <div class="logo">
+        <h1>Proyecto Colaborativo</h1>
+    </div>
 
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#contenido">Contenido</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
     <!-- ========== *** CONTENIDO (TU SECCIÓN) *** ========== -->
     <main id="contenido">
         <section class="info">
